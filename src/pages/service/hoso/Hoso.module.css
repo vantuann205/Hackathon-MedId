@@ -1,0 +1,245 @@
+/* Hoso.module.css */
+.content {
+  padding: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-header h2 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 50px;
+}
+
+.section-header p {
+  color: #777;
+  font-size: 0.9em;
+}
+
+.card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-section {
+  margin-bottom: 25px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.form-section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.sectionDesc {
+  color: #777;
+  font-size: 0.9em;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.form-grid {
+  display: flex; /* Sử dụng Flexbox để sắp xếp các form-group theo cột */
+  flex-direction: column; /* Sắp xếp các phần tử con (form-group) theo chiều dọc */
+  gap: 15px; /* Khoảng cách giữa các form-group */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px; /* Thêm khoảng cách dưới mỗi form-group */
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  color: #555;
+  font-size: 0.95em;
+  font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group input[type="datetime-local"],
+.form-group input[type="password"],
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="date"]:focus,
+.form-group input[type="datetime-local"]:focus,
+.form-group input[type="password"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0a9396;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.form-group select {
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="currentColor" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 1em;
+  padding-right: 30px;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.formHelp {
+  font-size: 0.8em;
+  color: #999;
+  margin-top: 5px;
+  display: block;
+}
+
+.btn-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.btn-mint {
+  background-color: #0a9396;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease;
+}
+
+.btn-mint:hover {
+  background-color: #0056b3;
+}
+
+.btn-mint:disabled {
+  background-color: #0a9396;
+  cursor: not-allowed;
+}
+
+.dropArea {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  color: #777;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.dragActive {
+  border-color: #0a9396;
+  background-color: #e9ecef;
+}
+
+.dropArea p {
+  margin-bottom: 10px;
+}
+
+.btnOutline {
+  background-color: transparent;
+  border: 1px solid #0a9396;
+  color: #0a9396;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btnOutline:hover {
+  background-color: #0a9396;
+  color: white;
+}
+
+.hiddenFileInput {
+  display: none;
+}
+
+.imagePreview {
+  max-width: 200px;
+  margin: 10px auto;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.imagePreview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.medicalImagesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.medicalImageItem {
+  position: relative;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.medicalImageItem img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.removeImageBtn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  font-size: 0.8em;
+  color: #dc3545;
+  cursor: pointer;
+  padding: 0;
+}
+
+.removeImageBtn:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.imageCounter {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.75em;
+}

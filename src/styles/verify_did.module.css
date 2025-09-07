@@ -1,0 +1,437 @@
+/* Web3-themed CSS for verify_did page */
+.web3Theme {
+  --primary: #00d4ff;
+  --accent: #ff00ff;
+  --background: #ffffff; /* White outer background */
+  --card-bg: #f8f9fa; /* Light gray for cards */
+  --text: #1a1a1a; /* Dark text for readability */
+  --text-secondary: #4a4a4a; /* Darker secondary text */
+  --border: #d0d0d0; /* Light gray border */
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --glow: 0 0 10px var(--primary);
+  --border-radius: 12px;
+  --transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  background: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #ffffff; /* White text for contrast on gradient */
+  /* text-shadow: var(--glow); */
+  animation: fadeIn 1s ease-in-out;
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: #e0e0ff; /* Light text for readability */
+  opacity: 0.9;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.mainContent {
+  padding: 3rem 0;
+}
+
+/* Card Styling */
+.card {
+  background: var(--card-bg); /* Light gray card background */
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 212, 255, 0.2);
+}
+
+.cardHeader {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.cardHeader h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.cardBody {
+  padding: 2rem;
+}
+
+/* Info Box */
+.infoBox {
+  background: #f1f3f5; /* Light gray for info box */
+  border-left: 4px solid var(--primary);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.infoBox h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.infoBox p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* Button Styles */
+.verifyButtonWrapper {
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+.btnPrimary {
+  background: linear-gradient(45deg, var(--primary), var(--accent));
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.btnPrimary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: 0.5s;
+}
+
+.btnPrimary:hover::before {
+  left: 100%;
+}
+
+.btnPrimary:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--glow);
+}
+
+.btnPrimary:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btnSecondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--primary);
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: var(--transition);
+}
+
+.btnSecondary:hover {
+  background: rgba(0, 212, 255, 0.1);
+  transform: translateY(-3px);
+}
+
+/* Spinner */
+.spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top: 3px solid #fff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Form Styling */
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  padding: 0.8rem;
+  background: #ffffff; /* White input background */
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  border-color: var(--primary);
+  box-shadow: var(--glow);
+  outline: none;
+}
+
+.formHelp {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
+.formActions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* File Drop Area */
+.dropArea {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  background: #f1f3f5; /* Light gray drop area */
+  transition: var(--transition);
+}
+
+.dropArea.dragging {
+  border-color: var(--primary);
+  background: rgba(0, 212, 255, 0.1); /* Neon tint when dragging */
+  box-shadow: var(--glow);
+}
+
+.dropArea p {
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+}
+
+.browseLink {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.preview {
+  max-width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* Success Message */
+.successMessage {
+  text-align: center;
+  padding: 2rem;
+  animation: pulse 2s infinite;
+}
+
+.successIcon {
+  width: 80px;
+  height: 80px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  margin: 0 auto 1.5rem;
+  box-shadow: var(--glow);
+}
+
+.successMessage h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.successMessage p {
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+}
+
+.nextSteps {
+  margin-top: 2rem;
+}
+
+/* DID Info */
+.didInfo {
+  background: #f1f3f5; /* Light gray for DID info */
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-left: 4px solid var(--primary);
+}
+
+.didInfo p {
+  margin: 0;
+  word-break: break-all;
+  color: var(--text-secondary);
+}
+
+/* Transaction Status */
+.txStatus {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #f1f3f5; /* Light gray for status */
+  border-radius: 8px;
+  color: var(--text);
+  text-align: center;
+}
+
+.txHash {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f1f3f5; /* Light gray for hash */
+  border-radius: 8px;
+  word-break: break-all;
+  font-family: monospace;
+  text-align: center;
+}
+
+.txHash a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+/* Wallet Warning */
+.walletWarning {
+  background: rgba(255, 193, 7, 0.1);
+  color: #ffcc00;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #ffcc00;
+}
+
+/* CIP Badge */
+.cipBadge {
+  background: var(--primary);
+  color: #fff;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin-left: 0.5rem;
+}
+
+.verifyNote {
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .formActions {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .btnSecondary {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .cardBody {
+    padding: 1.5rem;
+  }
+
+  .hero {
+    padding: 3rem 0;
+  }
+}
